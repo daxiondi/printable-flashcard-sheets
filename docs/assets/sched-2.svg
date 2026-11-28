@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f8fafc"/>
+  <circle cx="300" cy="300" r="225" fill="#fef3c7"/>
+  <!-- Open notebook + pencil -->
+  <rect x="145" y="190" width="310" height="230" rx="22" fill="#ffffff" stroke="#0f172a" stroke-width="12"/>
+  <line x1="300" y1="190" x2="300" y2="420" stroke="#0f172a" stroke-width="10"/>
+  <line x1="180" y1="245" x2="265" y2="245" stroke="#0d9488" stroke-width="12" stroke-linecap="round"/>
+  <line x1="180" y1="290" x2="265" y2="290" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
+  <line x1="180" y1="335" x2="245" y2="335" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
+  <line x1="335" y1="245" x2="420" y2="245" stroke="#0d9488" stroke-width="12" stroke-linecap="round"/>
+  <line x1="335" y1="290" x2="420" y2="290" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
+  <!-- Pencil -->
+  <g transform="translate(385 335) rotate(-38)">
+    <rect x="-18" y="-95" width="36" height="145" rx="8" fill="#f59e0b" stroke="#0f172a" stroke-width="10"/>
+    <polygon points="-18,50 18,50 0,84" fill="#fde68a" stroke="#0f172a" stroke-width="10" stroke-linejoin="round"/>
+    <rect x="-18" y="-118" width="36" height="26" rx="6" fill="#fda4af" stroke="#0f172a" stroke-width="10"/>
+  </g>
+</svg>

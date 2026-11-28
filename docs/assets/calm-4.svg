@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f8fafc"/>
+  <circle cx="300" cy="300" r="225" fill="#e0f2fe"/>
+  <!-- Glass of cool water + droplet -->
+  <polygon points="210,185 390,185 362,445 238,445" fill="#ffffff" stroke="#0f172a" stroke-width="14" stroke-linejoin="round"/>
+  <polygon points="224,270 376,270 356,437 244,437" fill="#38bdf8"/>
+  <path d="M224 270 Q262 252 300 270 T376 270" fill="none" stroke="#0284c7" stroke-width="10"/>
+  <path d="M300 112 C300 112 332 150 332 170 A32 32 0 1 1 268 170 C268 150 300 112 300 112 Z" fill="#0ea5e9" stroke="#0f172a" stroke-width="10"/>
+</svg>

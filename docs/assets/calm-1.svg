@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f8fafc"/>
+  <circle cx="300" cy="300" r="225" fill="#ecfeff"/>
+  <!-- Calm flower for smell the flower breathing -->
+  <line x1="300" y1="300" x2="300" y2="470" stroke="#16a34a" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="255" cy="405" rx="40" ry="20" transform="rotate(-25 255 405)" fill="#4ade80" stroke="#0f172a" stroke-width="10"/>
+  <ellipse cx="345" cy="405" rx="40" ry="20" transform="rotate(25 345 405)" fill="#4ade80" stroke="#0f172a" stroke-width="10"/>
+  <circle cx="300" cy="185" r="52" fill="#f9a8d4" stroke="#0f172a" stroke-width="10"/>
+  <circle cx="368" cy="235" r="52" fill="#f9a8d4" stroke="#0f172a" stroke-width="10"/>
+  <circle cx="342" cy="312" r="52" fill="#f9a8d4" stroke="#0f172a" stroke-width="10"/>
+  <circle cx="258" cy="312" r="52" fill="#f9a8d4" stroke="#0f172a" stroke-width="10"/>
+  <circle cx="232" cy="235" r="52" fill="#f9a8d4" stroke="#0f172a" stroke-width="10"/>
+  <circle cx="300" cy="256" r="46" fill="#fde047" stroke="#0f172a" stroke-width="10"/>
+  <!-- Gentle breath wave -->
+  <path d="M135 160 Q180 130 220 160" fill="none" stroke="#0284c7" stroke-width="10" stroke-linecap="round"/>
+  <path d="M380 160 Q420 130 465 160" fill="none" stroke="#0284c7" stroke-width="10" stroke-linecap="round"/>
+</svg>

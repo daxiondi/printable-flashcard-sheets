@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f8fafc"/>
+  <circle cx="300" cy="300" r="225" fill="#e0e7ff"/>
+  <!-- Cozy beanbag / quiet cushion + timer -->
+  <ellipse cx="300" cy="390" rx="160" ry="78" fill="#14b8a6" stroke="#0f172a" stroke-width="12"/>
+  <path d="M175 365 Q300 265 425 365" fill="#2dd4bf" stroke="#0f172a" stroke-width="12"/>
+  <!-- Sandglass / calm timer -->
+  <rect x="245" y="140" width="110" height="18" rx="9" fill="#0f172a"/>
+  <rect x="245" y="258" width="110" height="18" rx="9" fill="#0f172a"/>
+  <polygon points="260,158 340,158 300,208" fill="#fde047" stroke="#0f172a" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="260,258 340,258 300,208" fill="#fef08a" stroke="#0f172a" stroke-width="10" stroke-linejoin="round"/>
+</svg>

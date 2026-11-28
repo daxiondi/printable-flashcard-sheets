@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f8fafc"/>
+  <circle cx="300" cy="300" r="225" fill="#dcfce7"/>
+  <!-- Gold reward star -->
+  <polygon points="300,130 347,232 458,246 376,323 398,434 300,380 202,434 224,323 142,246 253,232" fill="#facc15" stroke="#0f172a" stroke-width="14" stroke-linejoin="round"/>
+  <circle cx="268" cy="285" r="11" fill="#0f172a"/>
+  <circle cx="332" cy="285" r="11" fill="#0f172a"/>
+  <path d="M272 325 Q300 352 328 325" fill="none" stroke="#0f172a" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f8fafc"/>
+  <circle cx="300" cy="300" r="225" fill="#ede9fe"/>
+  <!-- Calm headphones -->
+  <path d="M165 320 C165 180 435 180 435 320" fill="none" stroke="#0f172a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M165 320 C165 180 435 180 435 320" fill="none" stroke="#6366f1" stroke-width="10" stroke-linecap="round"/>
+  <rect x="135" y="290" width="66" height="128" rx="30" fill="#818cf8" stroke="#0f172a" stroke-width="12"/>
+  <rect x="399" y="290" width="66" height="128" rx="30" fill="#818cf8" stroke="#0f172a" stroke-width="12"/>
+  <!-- Soft smiling calm face -->
+  <circle cx="300" cy="355" r="78" fill="#fef3c7" stroke="#0f172a" stroke-width="10"/>
+  <path d="M266 342 Q278 330 290 342" fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M310 342 Q322 330 334 342" fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M276 382 Q300 402 324 382" fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round"/>
+</svg>
