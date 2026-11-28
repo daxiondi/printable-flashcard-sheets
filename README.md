@@ -7,8 +7,25 @@ Works in **Node.js**, **Cloudflare Workers**, **Deno**, **Bun**, or **any browse
 **Live Browser Generator (No Install):** [daxiondi.github.io/printable-flashcard-sheets](https://daxiondi.github.io/printable-flashcard-sheets/) — upload local images or load a starter pack, toggle A4/US Letter + 2×2/3×3 + Ink-Saver B&W, and Print/Save PDF in your browser.
 
 > **Want AI-generated consistent-character artwork + instant browser PDFs without writing JSON?**
-> - **Free No-Signup Printable Starter Packs:** [deck.pandaslink.com/free-packs](https://deck.pandaslink.com/free-packs?utm_source=github&utm_medium=readme&utm_campaign=printable_sheets)
+> - **Free No-Signup Printable Starter Packs (8 Decks, EN/DE/FR/ES):** [deck.pandaslink.com/free-packs](https://deck.pandaslink.com/free-packs?utm_source=github&utm_medium=readme&utm_campaign=printable_sheets)
 > - **Online Consistent-Style Studio (EN / DE / FR / ES):** [deck.pandaslink.com](https://deck.pandaslink.com/?utm_source=github&utm_medium=readme&utm_campaign=printable_sheets)
+
+---
+
+## Ready-to-Print Free Classroom & Therapy PDFs (Zero Watermarks)
+
+Download print-ready **US Letter & DIN A4 PDFs** directly from [Release `v1.0.0`](https://github.com/daxiondi/printable-flashcard-sheets/releases/tag/v1.0.0) or preview/print them online:
+
+| Printable Pack | Language & Format | Online Preview & Print Page | Direct PDF Download |
+| --- | --- | --- | --- |
+| **Autism Daily Visual Schedule & First-Then Cards** | EN · US Letter (Vector) | [Visual Schedule PDF](https://daxiondi.github.io/printable-flashcard-sheets/visual-schedule-autism-pdf.html) | [Download PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-Autism-Visual-Schedule-USLetter.pdf) |
+| **Calm-Down Corner Coping Strategies Cards** | EN · US Letter (Vector) | [Calm-Down Corner PDF](https://daxiondi.github.io/printable-flashcard-sheets/calm-down-corner-cards-pdf.html) | [Download PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-Calm-Down-Corner-Cards-USLetter.pdf) |
+| **Autism Social Story — Visiting the Dentist** | EN · US Letter (Color + Ink-Saver B&W) | [Dentist Social Story PDF](https://daxiondi.github.io/printable-flashcard-sheets/autism-social-story-pdf.html) | [Color PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-Autism-Dentist-Social-Story-USLetter.pdf) · [B&W PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-Autism-Dentist-Social-Story-InkSaver-BW.pdf) |
+| **Speech Therapy Initial S-Blends Articulation Cards** | EN · US Letter (Spoon, Spider, Star, Swing) | [SLP S-Blends PDF](https://daxiondi.github.io/printable-flashcard-sheets/speech-therapy-flashcards-pdf.html) | [Download PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-Speech-Therapy-S-Blends-USLetter.pdf) |
+| **Logopädie SCH-Laut Bildkarten** | DE/EN · DIN A4 (Schildkröte, Schmetterling, Schuh, Schaf) | [Logopädie A4 PDF](https://daxiondi.github.io/printable-flashcard-sheets/logopaedie-bildkarten-a4.html) | [Download A4 PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-Logopaedie-SCH-Laut-A4.pdf) |
+| **Sozialgeschichte: Besuch beim Zahnarzt (Autismus)** | DE · DIN A4 (Matching Character) | [Print on DeckMint](https://deck.pandaslink.com/api/free-pack/sozialgeschichte-zahnarzt-de?page=A4&utm_source=github&utm_medium=readme&utm_campaign=de_dentist) | [Download A4 PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-DE-Sozialgeschichte-Zahnarzt-A4.pdf) |
+| **Scénario Social Autisme (TSA) : Aller chez le dentiste** | FR · A4 (Même personnage) | [Scénario Social PDF](https://daxiondi.github.io/printable-flashcard-sheets/scenario-social-dentiste-pdf.html) | [Download A4 PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-FR-Scenario-Social-Dentiste-A4.pdf) |
+| **Historia Social Autismo (TEA): Ir al Dentista** | ES · A4 / Carta (Mismo personaje) | [Historia Social PDF](https://daxiondi.github.io/printable-flashcard-sheets/historia-social-dentista-pdf.html) | [Download A4 PDF](https://github.com/daxiondi/printable-flashcard-sheets/releases/download/v1.0.0/DeckMint-ES-Historia-Social-Dentista-A4.pdf) |
 
 ---
 
