@@ -4,6 +4,8 @@
 
 Works in **Node.js**, **Cloudflare Workers**, **Deno**, **Bun**, or **any browser** — outputs standalone print-ready HTML5 (`@page` CSS for instant browser Save-to-PDF) and millimeter-accurate vector SVG sheets.
 
+**Live Browser Generator (No Install):** [daxiondi.github.io/printable-flashcard-sheets](https://daxiondi.github.io/printable-flashcard-sheets/) — upload local images or load a starter pack, toggle A4/US Letter + 2×2/3×3 + Ink-Saver B&W, and Print/Save PDF in your browser.
+
 > **Want AI-generated consistent-character artwork + instant browser PDFs without writing JSON?**
 > - **Free No-Signup Printable Starter Packs:** [deck.pandaslink.com/free-packs](https://deck.pandaslink.com/free-packs?utm_source=github&utm_medium=readme&utm_campaign=printable_sheets)
 > - **Online Consistent-Style Studio (EN / DE / FR / ES):** [deck.pandaslink.com](https://deck.pandaslink.com/?utm_source=github&utm_medium=readme&utm_campaign=printable_sheets)
