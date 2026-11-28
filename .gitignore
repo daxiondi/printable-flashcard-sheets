@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+sheet.html
+sheet.svg
+*.generated.html
+*.generated.svg

@@ -1,0 +1,37 @@
+{
+  "title": "Morning & Classroom Routine — Social Story Deck",
+  "locale": "en",
+  "options": {
+    "pageSize": "A4",
+    "grid": "2x2",
+    "showCutLines": true,
+    "showCardNumbers": true,
+    "footerNote": "Printable Social Story Deck · Open in browser & Print to PDF at 100% scale"
+  },
+  "cards": [
+    {
+      "id": "brush-teeth",
+      "imageUrl": "../assets/social-story-flat.jpg",
+      "label": "Brush My Teeth",
+      "subtitle": "Zähne putzen · Se brosser les dents"
+    },
+    {
+      "id": "raise-hand",
+      "imageUrl": "../assets/ink-saver-bw.jpg",
+      "label": "Raise My Hand",
+      "subtitle": "Sich melden · Lever la main"
+    },
+    {
+      "id": "play-time",
+      "imageUrl": "../assets/de-logopaedie.jpg",
+      "label": "Toy Train Break",
+      "subtitle": "Spielpause · Pause jeu"
+    },
+    {
+      "id": "all-done",
+      "imageUrl": "../assets/social-story-flat.jpg",
+      "label": "Clean & Ready",
+      "subtitle": "Fertig für den Tag · Prêt pour l'école"
+    }
+  ]
+}

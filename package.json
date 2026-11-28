@@ -1,0 +1,41 @@
+{
+  "name": "printable-flashcard-sheets",
+  "version": "1.0.0",
+  "description": "Zero-dependency A4 & US Letter printable flashcard & social story PDF sheet generator (2x2 / 3x3 dashed cut lines + ink-saver B&W)",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "make-flashcard-sheet": "./bin/make-sheet.mjs"
+  },
+  "exports": {
+    ".": "./src/print-sheet.ts"
+  },
+  "scripts": {
+    "test": "node --test test/print-sheet.test.ts",
+    "example": "node bin/make-sheet.mjs examples/social-story.json --paper a4 --grid 2x2 --out sheet.html"
+  },
+  "keywords": [
+    "flashcards",
+    "printable",
+    "a4",
+    "us-letter",
+    "pdf",
+    "svg",
+    "social-stories",
+    "speech-therapy",
+    "special-education",
+    "logopaedie",
+    "aac",
+    "bilingual",
+    "typescript",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=22.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daxiondi/printable-flashcard-sheets.git"
+  },
+  "homepage": "https://github.com/daxiondi/printable-flashcard-sheets#readme"
+}

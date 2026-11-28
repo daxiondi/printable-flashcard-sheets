@@ -1,0 +1,37 @@
+{
+  "title": "Logopädie Bildkarten — Alltag & Sprachförderung (A4)",
+  "locale": "de",
+  "options": {
+    "pageSize": "A4",
+    "grid": "2x2",
+    "showCutLines": true,
+    "showCardNumbers": true,
+    "footerNote": "Logopädie & DaZ Schnittbogen · 100 % Skalierung beim Drucken"
+  },
+  "cards": [
+    {
+      "id": "die-eisenbahn",
+      "imageUrl": "../assets/de-logopaedie.jpg",
+      "label": "Die Eisenbahn",
+      "subtitle": "The toy train · über die Brücke fahren"
+    },
+    {
+      "id": "zaehne-putzen",
+      "imageUrl": "../assets/social-story-flat.jpg",
+      "label": "Zähne putzen",
+      "subtitle": "Brush teeth · Morgenroutine"
+    },
+    {
+      "id": "sich-melden",
+      "imageUrl": "../assets/ink-saver-bw.jpg",
+      "label": "Sich melden",
+      "subtitle": "Raise your hand · Im Klassenzimmer"
+    },
+    {
+      "id": "die-bruecke",
+      "imageUrl": "../assets/de-logopaedie.jpg",
+      "label": "Die Holzbrücke",
+      "subtitle": "The wooden bridge · Präpositionen üben"
+    }
+  ]
+}
